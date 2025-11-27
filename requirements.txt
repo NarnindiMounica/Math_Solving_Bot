@@ -1,0 +1,8 @@
+langchain
+streamlit
+langchain_classic
+langchain-groq
+wikipedia
+langchain_community
+langgraph
+numexpr
